@@ -1,0 +1,2 @@
+.fname::placeholder{color: red;}
+textarea{resize: none;} /*Para evitar redimensionar*/

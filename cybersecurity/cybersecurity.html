@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cibersecurity</title>
+    <link rel="stylesheet" href="cibersecurity.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="cyberLogo.png" alt="Pedralbes Logo" class="logo">
+            <h1 id="top">Pedralbes LegalTech Security</h1>
+        </div>
+        <nav>
+            <button onclick="showSection('about')" class="active" id="btn-about">About Our Company</button>
+            <button onclick="showSection('products')" id="btn-products">Products</button>
+            <button onclick="showSection('solutions')" id="btn-solutions">Solutions</button>
+            <button onclick="showSection('customers')" id="btn-customers">Customers</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>Trusted by several companies:</h2>
+            <img src="trusted_logos.png" alt="trusted-logos">
+            <ul class="side-menu">
+                <!--añadir grid con diferentes logos-->
+            </ul>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content" id="main">
+            <!-- ABOUT SECTION - esta se ve primero porque tiene "active" -->
+            <div id="about" class="section-info active">
+                <img src="cibersecurityheader.gif" alt="Cybersecurity">
+                <h2>About Our Company</h2>
+                <p><strong>Pedralbes is a cyber-legal response firm built for moments that matter.</strong></p>
+                <p>We help corporations respond to data breaches, cyberattacks, and regulatory investigations with speed, discretion, and legal certainty.</p>
+                <p>Our multidisciplinary team of cybersecurity specialists, forensic analysts, and lawyers works as one unit—from technical containment to regulatory notification, litigation strategy, and long-term risk reduction.</p>
+                <p>When digital threats become legal emergencies, Pedralbes stands between our clients and their most serious exposures.</p>
+                <br>
+                <h3><strong>What sets us apart:</strong></h3>
+                <ul>
+                    <li>Integrated cyber + legal response</li>
+                    <li>Incident-ready 24/7 teams</li>
+                    <li>Regulatory and litigation expertise</li>
+                    <li>Executive-level crisis management</li>
+                    <li>Absolute confidentiality</li>
+                </ul>
+            </div>
+
+            <!-- PRODUCTS SECTION -->
+            <div id="products" class="section-info">
+                <h2>Products</h2>
+                <img src="cyberProducts.gif" alt="Cyber Products">
+                <p>We have different service packages to offer</p>
+                <h3><strong>Pedralbes Cyber-Legal Services</strong></h3>
+                <ul>
+                    <li><strong>Incident Response Retainers</strong> On-call breach response, forensic investigation, and legal coordination.</li>
+                    <li><strong>Digital Forensics & Evidence Preservation</strong> Court-ready technical analysis and reporting.</li>
+                    <li><strong>Regulatory & Privacy Advisory</strong> GDPR and cross-border notification strategies.</li>
+                    <li><strong>Litigation & Enforcement Defense</strong> Representation before regulators and courts.</li>
+                    <li><strong>Cyber Risk Assessments</strong> Legal-technical audits of exposure and preparedness.</li>
+                    <li><strong>Executive Crisis Support</strong> Board advisory, communications strategy, and decision support.</li>
+                </ul>
+            </div>
+
+            <!-- SOLUTIONS SECTION -->
+            <div id="solutions" class="section-info">
+                    <h2>Solutions for Every Stage of a Cyber Crisis</h2>
+                    <img src="cyberattacks.gif" alt="Cyber Attacks">
+                    <h3>Before an Incident</h3>
+                    <ul>
+                        <li>Breach preparedness planning</li>
+                        <li>Legal exposure mapping</li>
+                        <li>Table-top simulations</li>
+                        <li>Compliance reviews</li>
+                    </ul>
+                    
+                    <h3>During an Incident</h3>
+                    <ul>
+                        <li>Immediate containment & investigation</li>
+                        <li>Legal privilege structuring</li>
+                        <li>Regulatory notification</li>
+                        <li>Ransomware advisory</li>
+                        <li>Stakeholder coordination</li>
+                    </ul>
+                    
+                    <h3>After an Incident</h3>
+                    <ul>
+                        <li>Litigation defense</li>
+                        <li>Regulatory negotiations</li>
+                        <li>Remediation programs</li>
+                        <li>Security redesign</li>
+                        <li>Insurance support</li>
+                    </ul>
+                    
+                    <h3>Our approach:</h3>
+                    <p>One team. One command structure. Full accountability.</p>
+            </div>
+
+            <!-- CUSTOMERS SECTION -->
+            <div id="customers" class="section-info">
+                <h2>Customers</h2>
+                <h2>Reliable service equals Happy Customers</h2>
+                <p>Pedralbes advises multinational corporations, financial institutions, healthcare providers, technology companies, and critical-infrastructure operators across Europe and beyond.</p>
+                <br>
+                <p>Our clients rely on us when:</p>
+                <ul>
+                    <li>Sensitive data is compromised</li>
+                    <li>Operations are disrupted</li>
+                    <li>Regulators are involved</li>
+                    <li>Litigation is imminent</li>
+                    <li>Reputation is at stake</li>
+                </ul>
+                <p>We operate with discretion and confidentiality—many engagements remain private, by design.</p>
+                <p><strong>Industries we serve:</strong></p>
+                <ul>
+                    <li>Financial Services</li>
+                    <li>Energy & Utilities</li>
+                    <li>Healthcare</li>
+                    <li>Manufacturing</li>
+                    <li>Retail & E-commerce</li>
+                    <li>Technology & SaaS</li>
+                    <li>Public Institutions</li>
+                </ul>
+            </div>
+
+        </main>
+    </div>
+
+    <a href="../index.html" class="top-button">↑ BACK</a>
+    <script src="cybersecurity.js"></script>
+</body>
+</html>

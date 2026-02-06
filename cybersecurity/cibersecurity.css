@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #0a0e27 0%, #1a1f3a 100%);
+    min-height: 100vh;
+    color: #e0e0e0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    padding: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* NAVIGATION */
+nav {
+    background: #0d1b3e;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: all 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+nav button:hover {
+    background: #1a237e;
+    border-bottom: 3px solid #02e6d3;
+}
+
+nav button.active {
+    background: #283593;
+    border-bottom: 3px solid #02e6d3;
+    font-weight: bold;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    max-width: 1400px;
+    margin: 30px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 280px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2a4a6f 100%);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    color: #02e6d3;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    border-bottom: 2px solid #02e6d3;
+    padding-bottom: 10px;
+}
+
+.side-menu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.side-menu > li {
+    margin-bottom: 12px;
+}
+
+.side-menu > li > span {
+    font-weight: bold;
+    color: #02e6d3;
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.side-menu ul {
+    list-style: none;
+    padding-left: 20px;
+    margin-top: 6px;
+}
+
+.side-menu ul li {
+    color: #b3d9ff;
+    padding: 4px 0;
+    border-left: 2px solid #4a6fa5;
+    padding-left: 12px;
+    margin-bottom: 4px;
+    font-size: 0.95em;
+}
+
+.side-menu ul li:before {
+    content: "→ ";
+    color: #02e6d3;
+}
+
+/* MAIN CONTENT */
+.content {
+    flex: 1;
+    background: linear-gradient(135deg, #1a2a4e 0%, #243b5e 100%);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* SECTIONS */
+.section-info {
+    display: none;
+}
+
+.section-info.active {
+    display: block;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.section-info h2 {
+    color: #00e6a9;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+.section-info h3 {
+    color: #64b5f6;
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.section-info p {
+    color: #e0e0e0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 1.05em;
+}
+
+/* MENU SECUNDARI */
+.menu-secundari {
+    margin-bottom: 20px;
+    display: inline-block;
+    background-color: rgba(0, 230, 118, 0.1);
+    padding: 10px 0;
+    border-radius: 8px;
+    list-style: none;
+}
+
+.menu-secundari li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.menu-secundari a {
+    color: #02e6d3;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.menu-secundari a:hover {
+    background: rgba(0, 230, 118, 0.2);
+    transform: translateY(-2px);
+}
+
+/* LOGO PRINCIPAL */
+.logo-principal {
+    width: 250px;
+    height: 250px;
+    background-image: url('cyberLogo.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: right;
+    margin: 0 0 20px 30px;
+}
+
+/* CHARACTERISTICS BOX */
+.characteristics {
+    background: rgba(0, 230, 118, 0.05);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border-left: 4px solid #00c7e6;
+}
+
+.characteristics ul {
+    list-style-position: inside;
+    color: #b3d9ff;
+}
+
+.characteristics li {
+    margin: 8px 0;
+    padding-left: 10px;
+    line-height: 1.6;
+}
+
+.characteristics li strong {
+    color: #02e6d3;
+}
+
+/* TOP BUTTON */
+.top-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #02e6d3 0%, #00c853 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 230, 118, 0.4);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.top-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 230, 118, 0.6);
+}
+
+/* SCROLLBAR PERSONALIZADO */
+.content::-webkit-scrollbar,
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.content::-webkit-scrollbar-track,
+.sidebar::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+.content::-webkit-scrollbar-thumb,
+.sidebar::-webkit-scrollbar-thumb {
+    background: #02e6d3;
+    border-radius: 10px;
+}
+
+.content::-webkit-scrollbar-thumb:hover,
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #00c853;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        max-height: 300px;
+    }
+    
+    .logo-principal {
+        float: none;
+        margin: 20px auto;
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    nav button {
+        font-size: 0.95em;
+        padding: 12px 20px;
+    }
+    
+    .content {
+        padding: 20px;
+    }
+    
+    .section-info h2 {
+        font-size: 1.8em;
+    }
+}
+.section-info img {
+    float: right;
+    width: 350px;
+    max-width: 45%; /* en pantallas pequeñas no ocupa todo */
+    margin: 0 0 20px 30px; /* margin: arriba derecha abajo izquierda */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 230, 118, 0.3);
+}
+/* Para que el contenido después del GIF no se pegue */
+.section-info h3:first-of-type {
+    clear: none; /* permite que el primer h3 esté al lado del GIF */
+}

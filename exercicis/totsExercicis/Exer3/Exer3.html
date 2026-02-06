@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="styles.css"> <!--Para el CSS-->
+    </head>
+    <body>
+        <hr>
+    <mark>Exer3</mark> Es tracta de fer la seguënt taula:
+    <hr>
+    <br>
+    <table boder="1" style="border-collapse: collapse; text-align:center;">
+    <!-- FILA 1 (3 columnas y 2 colspan) -->
+        <tr>
+            <td></td>
+            <td colspan="3">
+                <img src="mp4_1.png"></a>
+            </td>
+            <td colspan="2"><img src="mp4_2.png"></a></td>
+        </tr>
+    <!-- FILA 2 (6 columnas) -->
+        <tr>
+            <th class="gris">Capacitat</th> <!--Negreta-->
+            <td class="amarillo">2GB</td>
+            <td class="amarillo">4GB</td>
+            <td class="amarillo">8GB</td>
+            <td>32GB</td>
+            <td>2GB</td>
+        </tr>
+    <!-- FILA 3 (5 columnes y 1 colspan) -->
+        <tr>    
+            <th class="gris">Colors</th>
+            <th class="amarillo">Blanc</th>
+            <td class="amarillo">
+                <ul> <!--A list goes inside ul or ol-->
+                    <li>Negre</li>
+                    <li>Rosa</li>
+                    <li>Daurat</li>
+                </ul>
+            </td>
+            <th class="amarillo">Negre</th>
+            <td colspan="2">
+                <ul>
+                    <li>Negre</li>
+                    <li>Blanc</li>
+                </ul>
+            </td>
+        </tr>
+    <!-- FILA 4 (3 columnas y 2 colspan)-->
+        <tr>
+            <th class="gris">Pantalla</th>
+            <th colspan="3" class="amarillo">3 polzades</th>
+            <th colspan="2">7 polzades</th>
+        </tr>
+    <!--FILA 5-->
+        <tr>
+            <th rowspan="2" class="gris">Temps de càrrega</th>
+            <th colspan="3" rowspan="2" class="amarillo">1 hora</th>
+            <th colspan="2">5 hores</th>
+        </tr>
+    <!--FILA 6-->
+        <tr>
+            <th colspan="2">30 minuts per a 75%</th> <!--Como las otras ya usan las cceldas de abajo, esta cuenta como la primera fila-->
+        </tr>
+    </table>
+    </body>
+    </html>

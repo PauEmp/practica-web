@@ -1,0 +1,141 @@
+*{ /*eliminar margen por defecto*/
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box; /*para que el padding no sume su ancho??*/
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+header{
+    height: 100vh; /* darle tamaño para que se vea completo*/
+    background-image: url('coding.gif');
+    background-size: cover; /*toda la pág.*/
+    background-position: center;
+    background-attachment: fixed;
+    position: relative; 
+    display: flex; /*modo flexible ...*/
+    flex-direction: column; /*se posiciona un div debajo del otro*/
+}
+/* Overlay oscuro para mejorar legibilidad */
+.header-title::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1; /*va al frente*/
+}
+nav{
+    position: relative; /* aparacen los 3 respecto al padre (en horizontal) */
+    z-index: 2; /*lo valores del nav se sobreponen*/
+    display: flex; /* uno al lado del otro*/
+    justify-content: center;
+    gap: 60px; /*entre divs*/
+    /* background: rgba(0,0,0,0.3); */
+    background-color: rgb(9, 43, 82);
+    padding: 20px 0px;
+    margin-bottom: 30px;
+}
+nav a{ /* del header arriba */
+    font-size: 1em;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    opacity: 0.3;
+}
+.header-title {
+    width: 100%;
+    height: 90vh;
+    justify-content: center; /*centrar - (vertic.)*/
+}
+.header-title h1{
+    color: #ffffff;
+    font-size: 3em;
+    margin: 50px auto; /*titulo separado del top y en medio*/
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+.header-title p{ /*cambiar ubicación txt para que se vea*/
+    position: absolute; /*para que ek texto se posicione debajo*/
+    left: 30%;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 200px; /*texto + abajo*/
+    color: rgb(255, 255, 255);
+    text-shadow: 0 6px 8px rgba(0, 0, 0, 1);
+    width: 700px;
+}
+header div{
+    display: flex;
+}
+.contenedor{ /*crear contenedor padre para usar el flexbox*/
+    display: flex; /*centra contenido*/
+    justify-content: center; /* junto con justify-content*/
+    gap: 25px; /*espacio entre fichas*/
+    padding: 20px;
+}
+.fitxa{
+    background-color: #23566C;
+    position: relative; /*abs. haria que la imagen salga del flujo. Relative: to the parent*/
+    width: 425px;
+    min-height: 600px; /*misma medida y que entre la foto*/
+    text-align: center; /*texto en el centro*/
+    border-radius: 15px;
+    align-items: center;
+    /* overflow: hidden; no lo necesito */
+}
+.fitxa h1, .fitxa p{
+    display: block;
+    text-decoration: none; /*subrayado por defecto (a:link) se quita*/
+}
+.fitxa:hover{
+    box-shadow: 6px 10px 10px #21172e;
+}
+.fitxa a, header a{ /*enlace dentor fitxa y del header*/
+    text-decoration: none;
+    color: white;
+}
+h1{ /*solo añadir sombra a los títulos*/
+    margin: 25px;
+    font-size: 3em;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+p{
+    padding: 25px;
+    font-size: 1.7em;
+    line-height: 1.4; /*espacio entre líneas del txt*/
+}
+h1, p {
+    z-index: 1; /*texto queda por encima*/
+}
+.imgApunts, .imgExer, .imgCybersecurity{
+    height: 250px;
+    width: 100%;
+    background-size: cover; /*Ajustar img al div*/
+    background-position: center; /*centrar img*/
+    background-repeat: no-repeat;
+    border-radius: 15px;
+}
+.imgApunts{ /*añadir altura a un div par que aparezca*/
+    background-image: url("apuntesFoto.png");
+    min-height: 300px;
+    margin: 30px auto 10px auto;
+}
+.imgExer{background-image: url("ejerciciosFoto.png");}
+.imgCybersecurity{background-image: url("cyberFoto.jpeg");}
+footer{
+    margin-top: 90px; /*separación con fitxa (top)*/
+    text-align: center;
+}
+footer {
+    background: #1b191a;
+    
+    padding-bottom: 2px; /*para que no haya tanta separación entre frases*/
+}
+footer p{
+    color: white;
+    font-size: 1.2em; /*letra + pequeña*/
+}

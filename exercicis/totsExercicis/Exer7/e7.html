@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercici 7: Vídeo, Video YouTube, Audio, Imagen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url(fondo.jpg); background-size: cover;">
+    <hr><mark>Exer7</mark> Es tracta de:<br>
+    <ul>
+        <li>Descarregar un video en format mp4 i inserir-lo amb una imatge de portada determinada. El vídeo ha de mostrar els botons de control (play, volum, etc.), i reproducir-se de manera automàtica, en silenci, i en bucle.</li>
+        <li>Incurstar un vídeo de Youtube</li>
+        <li>Incloure un àudio</li>
+        <li>Posar una imatge de fons</li>
+    </ul><hr> <!--Descarregar vídeo i inserir-lo amb una imatge de portada--> <!--poster es la portada predeterminada-->
+    <video
+        src="video.mp4"
+        poster="poster.jpg"
+        controls
+        autoplay
+        muted
+        loop
+        poster="portadaVideo.png"
+        width="200">
+    </video> <!--YouTube embeded-->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/A7rgSRyLdQw?si=ngYuYV4kO5xc_xx8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+</body> <!--Arreglar video YouTube-->
+</html>

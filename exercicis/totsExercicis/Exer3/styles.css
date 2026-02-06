@@ -1,0 +1,14 @@
+table{
+    border: 1px solid black; /*línea del borde*/
+    border-collapse: collapse; /*evita bordes doble*/
+}
+td, th{ /*borde para cada celda*/
+    border: 1px solid black;
+    padding: 8px;
+}
+.gris{ /*Para definir el color para ponerlo en HTML*/
+    background-color: grey;
+}
+.amarillo{
+    background-color: yellow;
+}

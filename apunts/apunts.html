@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apuntes Llenguatje de Marques</title>
+    <link rel="stylesheet" href="apuntsStyle.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">HOME</a>
+            <a href="../exercicis/exercicis.html">EXERCICIS</a> <!--pequeña descripción del proyecto-->
+            <a href="../cybersecurity/cybersecurity.html">PLS Inc.</a>
+        </nav>
+    </header>
+    <div class="portada">
+        <h1>Apunts Llenguatge de Marques (HTML i CSS)</h1>
+        <div class="logo"><img src="programming-icons.png" alt="iconos">
+        </div>
+    </div>
+<main class="container">
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle1.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>Conceptes generals:</h2>
+                <ul>
+                    <li><strong>HTML</strong> consta de 2 parts: <code>&lt;head&gt;</code>, on es troba la informació del document (metadades, títol, i favicon), i el <code>&lt;body&gt;</code>, on es troba tot el contingut visible.</li>
+                    <li><strong>XML:</strong> S'utilitza per a dades estructurades i intercanvi d'informació</li>
+                    <li><strong>Etiquetes Semàntiques:</strong> <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code></li>
+                    <li><strong>Entitats HTML:</strong> Els símbols especials s'escriuen amb <code>&amp;lt;</code> (&lt;) i <code>&amp;gt;</code> (&gt;)</li>
+                </ul>
+            <h2>Etiquetes d’estil bàsiques:</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Etiqueta</th>
+                            <th>Funció</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code> i <code>&lt;p&gt;</code></td>
+                            <td>Encapçalaments i paràgrafs</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;b&gt;</code> / <code>&lt;strong&gt;</code></td>
+                            <td>Negreta (strong és semàntic)</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;i&gt;</code> / <code>&lt;em&gt;</code></td>
+                            <td>Cursiva (em és semàntic)</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;u&gt;</code></td>
+                            <td>Subratllat</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;big&gt;</code></td>
+                            <td>Text més gran</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;small&gt;</code></td>
+                            <td>Text més petit</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;mark&gt;</code></td>
+                            <td>Ressaltat</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;del&gt;</code></td>
+                            <td>Text eliminat</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;sup&gt;</code></td>
+                            <td>Superíndex (exponent)</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;sub&gt;</code></td>
+                            <td>Subíndex</td>
+                        </tr>
+                    </tbody>
+                </table>
+        </div>
+    </article>
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle2.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>Llistes:</h2>
+            <h3>Llistes Ordenades (<code>&lt;ol&gt;</code>)</h3>
+                <p>S'utilitzen quan l'ordre és important:</p>
+                <div class="code-box">
+                    <code>&lt;ol&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;li&gt;Carn&lt;/li&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;li&gt;Peix&lt;/li&gt;</code><br>
+                    <code>&lt;/ol&gt;</code>
+                </div>
+                <p>Tipus d'ordenació:</p>
+                <ul>
+                    <li>&lt;ol type="1"&gt; → 1, 2, 3</li>
+                    <li>&lt;ol type="I"&gt; → I, II, III</li>
+                    <li>&lt;ol type="i"&gt; → i, ii, iii</li>
+                    <li>&lt;ol type="A"&gt; → A, B, C</li>
+                    <li>&lt;ol type="a"&gt; → a, b, c</li>
+                </ul>
+            <h3>Llistes Desordenades (<code>&lt;ul&gt;</code>)</h3>
+                <p>S'utilitzen quan l'ordre no importa. Estils de punt en CSS</p>
+                <div class="code-box">
+                    <code>&lt;ul&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;li&gt;Aigua&lt;/li&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;li&gt;Ous&lt;/li&gt;</code><br>
+                    <code>&lt;/ul&gt;</code>
+                </div>
+                <p><strong>Estils de punts:</strong></p>
+                <ul class="bullet-demo">
+                    <li style="list-style-type: disc;">disc ●</li>
+                    <li style="list-style-type: circle;">circle ○</li>
+                    <li style="list-style-type: square;">square ■</li>
+                </ul>
+                <p>Exemple: style="list-style-type: square;"</p>
+                <h3>Llistes de Definició (<code>&lt;dl&gt;</code>)</h3>
+                <p>Per a glossaris, termes i definicions:</p>
+                <div class="code-box">
+                    <code>&lt;dl&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;dt&gt;HTML&lt;/dt&gt;</code><br>
+                    &nbsp;&nbsp;<code>&lt;dd&gt;Llenguatge de marques utilitzat per crear pàgines web.&lt;/dd&gt;</code><br>
+                    <code>&lt;/dl&gt;</code>
+                </div>
+        </div>
+    </article>
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle3.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>CSS i estils útils</h2>
+            <h3>Inserir estils al document</h3>
+            <pre><code>&lt;head&gt;
+        &lt;style&gt;
+            /* Estils aquí */
+        &lt;/style&gt;
+    &lt;/head&gt;</code></pre>
+            <h3>Propietats útils</h3>
+                <ul>
+                    <li>font-weight → gruix de la lletra (ex: bold)</li>
+                    <li>text-decoration → subratllat, línia, etc.</li>
+                    <li>border-collapse: collapse → unir marges de taules</li>
+                </ul>
+            <h2>Taules HTML</h2>
+            <h3>Estructura bàsica</h3>
+                <pre><code>&lt;table&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Capçalera&lt;/th&gt;
+                &lt;td&gt;Cel·la normal&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;</code></pre>
+        <table>
+            <caption>Exemple</caption>
+            <tr>
+                <th colspan="2">Nom (colspan)</th>
+                <th>Cognom</th>
+                <th rowspan="2">Alumne (rowspan)</th>
+            </tr>
+            <tr>
+                <td>Ana</td>
+                <td>Maria</td>
+                <td>Puerta</td>
+                <td>20</td>
+            </tr>
+        </table>
+        <h2>Altres elements útils</h2>
+                <ul>
+                    <li>&lt;caption&gt; → títol de la taula</li>
+                    <li>&lt;colgroup&gt; i &lt;col&gt; → agrupar columnes i donar estil</li>
+                    <li><strong>colspan</strong> → ocupa diverses columnes</li>
+                    <li><strong>rowspan</strong> → ocupa diverses files</li>
+                </ul>
+        </div>
+    </article>
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle4.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>Formularis</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Etiqueta/Element</th>
+                        <th>Funció</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>&lt;form&gt;</td>
+                        <td>Contenidor del formulari</td>
+                    </tr>
+                    <tr>
+                        <td>action</td>
+                        <td>On s'envien les dades</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;input&gt;</td>
+                        <td>Camps de text, botons, etc.</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;select&gt;&lt;option&gt;</td>
+                        <td>Llistes desplegables (opcions diverses)</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;textarea&gt;</td>
+                        <td>Text llarg</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;fieldset&gt;</td>
+                        <td>Quadre per agrupar camps</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;legend&gt;</td>
+                        <td>Títol del fieldset</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;label&gt;</td>
+                        <td>Etiqueta descriptiva d'un camp</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Exemple</h3>
+            <form>
+                <fieldset>
+                    <legend>Dades personals</legend>
+                    <label for="nom">Nom:</label>
+                    <input id="nom" type="text" required>
+                    <label for="missatge">Missatge:</label>
+                    <textarea id="missatge"></textarea>
+                </fieldset>
+            </form>
+            <ul>
+                <li>type, id, name, placeholder</li>
+                <li>required, hidden</li>
+                <li>select + option</li>
+            </ul>
+        </div>
+    </article>
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle5.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>CSS</h2>
+            <h3>Inserir CSS</h3>
+                <ul>
+                    <li>Intern: &lt;style&gt;</li>
+                    <li>Extern: &lt;link&gt;</li>
+                </ul>
+            <h3>Selectors CSS</h3>
+                <p><strong>div.ficha</strong> → div amb classe. Exemple: <code>div.ficha { background: green; }</code></p>
+                <p><strong>div .ficha</strong> → element dins d’un div. Exemple: <code>div .ficha { background: blue; }</code></p>
+            <h3>Pseudoclasses</h3>
+                <pre><code>header:hover { background-color: lightblue; }
+input:focus {background-color: lightyellow;}</code></pre>
+        <h3><strong>Box Model</strong></h3>
+        <p>Un element està compost per: Content → Padding → Border → Margin</p>
+        <h2>Maquetació web</h2>        
+        <h3>Display</h3>
+                <ul>
+                    <li>inline → no comença nova línia</li>
+                    <li>block → ocupa tota la línia</li>
+                    <li>inline-block → combinació d'ambdós</li>
+                </ul>
+        <h3>Position</h3>
+                <ul>
+                    <li>relative → respecte a la seva posició normal</li>
+                    <li>absolute → respecte al primer parent posicionat</li>
+                </ul>
+        </div>
+    </article>
+    <article>
+        <div class="liniaVertical">
+            <img src="imgArticle6.png" alt="fotoArticulo">
+        </div>
+        <div class="contenidoArticulo">
+            <h2>Elements multimèdia</h2>
+            <div>
+                <video controls muted loop><source src="video.mp4"></video>
+                <audio src="so.mp3" controls></audio>
+                <iframe src="https://www.youtube.com/embed/ID"></iframe>
+                <img src="foto.jpg" alt="Foto">
+            </div>
+            <h2>Altres conceptes</h2>
+            <h3>Icona de la pàgina web (favicon)</h3><p>&lt;link rel="icon" href=""logo.ico&lt;</p>
+            <h3>Background position (CSS)</h3><p>Configurar la posició del fons:</p>
+            <p>Exemple: background-position: center; OR top right;</p>
+            <h2>Atribut target Per obrir un enllaç en una pestanya nova:</h2>
+            <p>&lt;a href="https://exemple.com" target="_blank"&gt;Enllaç&lt;/a&gt;</p>
+        </div>
+    </article>
+</main>
+<!--añadir un boton TOP y un botón que permita vovler atrás (solo lo k está dentro de este mini proyecto)-->
+<div><a href="#" class="top-button">↑</a></div>
+<script src="apuntsScript.js"></script>
+</body>
+</html>
+
+<!-- <div class="container container-471717" style="translate: none; rotate: none; scale: none; left: 0px; top: 0.0876464px; margin: 0px; max-width: 977px; width: 977px; max-height: 552px; height: 552px; padding: 0px; box-sizing: border-box; position: fixed; transform: translate(0px, 0px);"> 
+    <div class="article--sliding-text__wrapper animated-text animated-text-471717" style="translate: none; rotate: none; scale: none; transform: translate3d(-298.619px, 0px, 0px);"> 
+    <div class="article--sliding-text__title  u-text-color-neutral-white">
+        article 1 
+    </div> 
+    </div> 
+    </div> -->
+<!--element.style {
+    translate: none;
+    rotate: none;
+    scale: none;
+    left: 0px;
+    top: 0.0876464px;
+    margin: 0px;
+    max-width: 977px;
+    width: 977px;
+    max-height: 552px;
+    height: 552px;
+    padding: 0px;
+    box-sizing: border-box;
+    position: fixed;
+    transform: translate(0px, 0px);
+}
+    -->

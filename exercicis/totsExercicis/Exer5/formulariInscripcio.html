@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <hr><mark>Exer5</mark> Es tracta de fer el següent formulari<hr>
+    <h1>Formulari</h1>
+    <p>Els camps marcats amb (*) són obligatoris</p>
+    <form action="https://daw.inspedralbes.cat/form/action.php">
+        <!--Collects user input and it sends it to a server. It allows submission buttons to work-->
+        <fieldset> <!--A visual box around grouped controls. Can include a <legend> label-->
+            <legend>Dades personals</legend><br>
+            <label for="fname">(*) Nom i cognoms:</label>
+            <input class="fname" required type="text" name="nom" id="fname" placeholder="Escriu el teu nom">
+            <br><br>
+            <label for="birthdate">Data naixement:</label>
+            <input type="date" name="birthdate" id="birthdate">
+            <br><br>
+            <label for="userEmail">Email:</label>
+            <input type="email" name="email" id="useremail">
+            <br><br>
+            <label for="genere">Gènere:</label><br>
+            <input type="radio" name="genere" id="female" value="Femení">
+            <label>Femení</label><br>
+            <input type="radio" name="genere" id="male" value="Masculí">
+            <label>Masculí</label><br>
+            <br><br>
+            <label for="poblacio">Població:</label>
+            <select name="poblacio" id="poblacio">
+                <option hidden="default">-insereix-</option>
+                <option value="BCN">Barcelona</option>
+                <option value="VNC">Valencia</option>
+                <option value="MDR">Madrid</option>
+                <br>
+        </select> <!--Allows to slect many options-->
+        </fieldset>
+        <br>
+        <input type="checkbox" name="dinar" id="dinar">
+        <label for="dinar">Vindràs a dinar?</label>
+        <br><br>
+        <label for="provincies">Provincies on t'agradaria viure:</label><br><!--Salt de línea-->
+            <select name="provincies" id="provincies" size="4">
+                <option value="LL">Lleida</option>
+                <option value="Gir">Girona</option>
+                <option value="Tarr">Tarragona</option>
+                <option value="BCN">Barcelona</option>
+        </select><br><br>
+        <label for="Observacions">Observacions:</label>
+        <br>
+        <textarea rows="6" cols="45" name="observacions" id="observacions" placeholder="Pots posar aqui la teva observació. Fes que aquest quadre no es pugui redimensionar!"></textarea>
+        <br>
+        <input type="button" value="Aquest botó no fa res">
+        <input type="reset" value="Aquest botó restableix el formulari">
+        <input type="submit" value="Aquest botó envia el formulari">
+    </form>
+</body>
+</html>

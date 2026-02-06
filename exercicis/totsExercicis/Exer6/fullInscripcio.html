@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Inscripció Cicle Superior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <hr><mark>Exer6</mark> Es tracta de fer el següent formulari<hr>
+    <h1 style="text-align: center;">FULL D'INSCRIPCIÓ <br>
+        EN ELS CICLES FORMATIUS DE GRAU SUPERIOR</h1>
+        <form action="https://daw.inspedralbes.cat/form/action.php">
+            <fieldset class="caixa1"><!--Box to group related input fields-->
+                <legend>Dades personals</legend></th><!--A title or label for the filedset-->
+                <table>
+                <tr>
+                    <td><label for="name">Nom:</label><br>
+                        <input size="25" id="name" type="text"><!--Text box where users can fill in info-->
+                    </td><!--for="" to describe what the input is for-->
+                    <td><label for="lastname">Cognoms:</label><br><!--Para vincular el título con la caja-->
+                        <input size="25" id="lastname" type="text">
+                    </td>
+                    <td><label for="dni">DNI:</label><br>
+                        <input size="25" id="dni" type="text"></td>
+                </tr>
+                <tr>
+                    <td><label for="llocnaixement">Localitat Naixement:</label><br>
+                        <input size="25" id="llocnaixement" type="text">
+                    </td>
+                    <td><label for="province">Província:</label><br>
+                        <select name="province" id="province">
+                            <option value="" hidden>-seleciona-</option>
+                            <option value="BCN">Barcelona</option>
+                            <option value="GRN">Girona</option>
+                            <option value="LLDA">Lleida</option>
+                            <option value="TGNA">Tarragona</option>
+                        </select>
+                    </td>
+                    <td><label for="birthdate">Data Naixement:</label><br>
+                        <input id="birthdate" type="date" name="birthdate"></td>
+                </tr>
+                    <tr>
+                    <td colspan="2"><label for="address">Adreça:</label><br>
+                        <input size="50" id="address" type="text" name="adreça">
+                    </td>
+                    <td><label for="zipcode">Codi Postal:</label><br>
+                        <input size="10" id="zipcode" type="text" name="zipcode">
+                    </td>
+                </tr>
+                </table>
+            </fieldset>
+            <fieldset class="caixa2">
+                <legend>Mode d'accés</legend>
+                <ul>
+                    <input type="radio" name="mode" id="directe">
+                    <label for="directe">Directe</label>
+                    <ol>
+                        <input type="radio" name="nivell" id="batxillerat">
+                        <label for="batxillerat">Batxillerat</label>
+                    </ol>
+                    <ol>
+                        <input type="radio" name="nivell" id="garumitja">
+                        <label for="garumitja">Grau mitjà</label>
+                    </ol>
+                    <ol><!--name="" al ser igual, solo deja que una opción-->
+                        <input type="radio" name="nivell" id="altres">
+                        <label for="altres">Altres</label>
+                        <input size="10" id="altres" type="text" name="altres">
+                    </ol>
+                <input type="radio" name="mode" id="prova">
+                    <label for="prova">Prova Lliure</label>
+                </ul>
+            </fieldset>
+            <fieldset class="caixa3">
+                <legend>Documents Adjuntats</legend>
+                    <input type="checkbox" name="mode" id="copydni">
+                    <label for="copydni">Fotocopia DNI</label>
+                    <input type="file" name="copydni" id="copydni">
+                    <br><br>
+                    <input type="checkbox" name="mode" id="certAcademic">
+                    <label for="certAcademic">Certificat Academic</label>
+                    <input type="file" name="certAcademic" id="certAcademic">
+                    <br><br>
+                    <input type="checkbox" name="altresDoc" id="altresDoc">
+                    <label for="altresDoc">Altres documents</label>
+            </fieldset>
+        </form>
+</body>
+</html>

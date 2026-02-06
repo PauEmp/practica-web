@@ -1,0 +1,44 @@
+.caption.horari{
+    text-align: center;
+    margin-bottom: 0; /*elimina el espacio debajo del capiton*/
+    padding-bottom: 0;}
+/*texto*/
+.center{
+    text-align: center;}
+.left{
+    text-align: left;}
+/*bordes*/
+.no-border-table{ /*Create no bordered tables*/
+    border: none;}
+.border-table{
+    border: 1px solid black;
+    border-collapse: collapse;} /*border-collapse: collapse; tiene que estar en la tabla*/
+.cel-border td, /*Tiene que estar separado o sino será TODOS los th*/
+.cel-border th {
+    border: 1px solid black;  /*No hacce falta border-collapse: collapse;*/
+}
+.no-cel-border td, th {
+    border: none;
+}
+/*Texto*/
+table{
+    width: 100%;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+/*Bordes*/
+td, th { /*Space between its content and its border*/
+    border: 1px;
+    padding: 8px;
+}
+/*colores del horario*/
+.gris{background-color: #E0E0E0;}
+.grey{background-color: #D5D2CE;}
+.rojo{background-color: #E47B83;}
+.azul{background-color: #0080C0;}
+.celeste{background-color: #57FFFF;}
+.amarillo{background-color: #FFFF00;}
+.morado{background-color: #FF0042;}
+.lila{background-color: #617FB2;}
+.naranja{background-color: #FF8000;}
+.verde{background-color: #D2FFA0;}
